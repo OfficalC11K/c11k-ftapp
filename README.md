@@ -11,7 +11,7 @@ Fling Things and People (PlaceId: `6961824067`) için tek dosyalık, harici küt
 Dosyayı GitHub deposunun kök dizinine (`C11K_FTAP.lua`) koyup herkese açık bir depo kullan:
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/KULLANICI/REPO/main/C11K_FTAP.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/OfficalC11K/REPO/main/C11K_FTAP.lua"))()
 ```
 
 - Depo **public** olmalı.
